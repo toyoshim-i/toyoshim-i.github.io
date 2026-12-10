@@ -44,7 +44,7 @@
         </div>
         <div class="telemetry-row">
           <span class="t-key">LIVE_DEMOS</span>
-          <span class="t-val accent-cyan">07 ACTIVE NODES</span>
+          <span class="t-val accent-cyan">09 ACTIVE NODES</span>
         </div>
         <div class="telemetry-row">
           <span class="t-key">DOC_PORTALS</span>
@@ -60,10 +60,10 @@
     <nav class="control-bar" aria-label="Project filters and search">
       <div class="filter-group" role="group" aria-label="Category filter">
         <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
-          <span class="chip-prefix">[00]</span> ALL <span class="chip-count">20</span>
+          <span class="chip-prefix">[00]</span> ALL <span class="chip-count">21</span>
         </button>
         <button type="button" class="filter-chip" data-filter="demo" aria-pressed="false">
-          <span class="chip-prefix">[01]</span> LIVE DEMOS <span class="chip-count">8</span>
+          <span class="chip-prefix">[01]</span> LIVE DEMOS <span class="chip-count">9</span>
         </button>
         <button type="button" class="filter-chip" data-filter="webgpu" aria-pressed="false">
           <span class="chip-prefix">[02]</span> WebGPU / AI <span class="chip-count">5</span>
@@ -400,6 +400,43 @@
               <span aria-hidden="true">▶</span> LAUNCH DEMO
             </a>
             <a href="https://github.com/toyoshim-i/Karakuri" class="btn-repo" aria-label="GitHub Repository: Karakuri">
+              GitHub ↗
+            </a>
+          </footer>
+        </article>
+
+        <!-- 9. TSC-16 -->
+        <article class="card pane-card" data-category="demo" data-tags="tsc tsc-16 synth synthesizer pcm fm wasm audioworklet midi aun rust vst3 clap rp2350 msx chip audio">
+          <header class="card-header">
+            <div class="pane-head">
+              <span class="node-id">SYS-08 // PCM_FM_SYNTH</span>
+              <span class="live-badge cyan"><span class="pulse" aria-hidden="true"></span>LIVE WASM</span>
+            </div>
+            <h3>
+              <a href="https://toyoshim-i.github.io/tsc/" class="card-link">
+                TSC-16 <span class="title-sub">// 16-Voice PCM/FM Synth</span>
+              </a>
+            </h3>
+            <p class="card-tagline">Clean-Room 16-Voice PCM/FM Synthesizer Chip &amp; WebAssembly AudioWorklet Workstation</p>
+          </header>
+
+          <div class="card-content">
+            <p>
+              16-voice hybrid PCM/FM synthesizer chip with 16 built-in ROM waveforms, 2-op FM, resonant SVF, LFO, 3x AHDSR EGs, and stereo reverb. The exact same <code>Aun</code> DSP kernel compiles to ARM Cortex-M33 (RP2350 / MSX), native VST3/CLAP, and browser WebAssembly AudioWorklet with Web MIDI support.
+            </p>
+            <ul class="tech-tags" role="list" aria-label="TSC-16 tech stack">
+              <li>Wasm / AudioWorklet</li>
+              <li>Aun Fixed-Point DSP</li>
+              <li>Web MIDI / egui</li>
+              <li>VST3 / CLAP / RP2350</li>
+            </ul>
+          </div>
+
+          <footer class="card-footer">
+            <a href="https://toyoshim-i.github.io/tsc/" class="btn-launch" aria-label="Launch Demo: TSC-16 WebAssembly Synthesizer">
+              <span aria-hidden="true">▶</span> LAUNCH DEMO
+            </a>
+            <a href="https://github.com/toyoshim-i/tsc" class="btn-repo" aria-label="GitHub Repository: tsc">
               GitHub ↗
             </a>
           </footer>
