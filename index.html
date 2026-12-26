@@ -406,7 +406,7 @@
         </article>
 
         <!-- 9. TSC-16 -->
-        <article class="card pane-card" data-category="demo" data-tags="tsc tsc-16 synth synthesizer pcm fm wasm audioworklet midi aun rust vst3 clap rp2350 msx chip audio">
+        <article class="card pane-card" data-category="demo" data-tags="tsc tsc-16 synth synthesizer pcm fm wasm audioworklet midi aun rust vst3 clap rp2350 famicom nes msx cartridge webusb chip audio">
           <header class="card-header">
             <div class="pane-head">
               <span class="node-id">SYS-08 // PCM_FM_SYNTH</span>
@@ -414,27 +414,31 @@
             </div>
             <h3>
               <a href="https://toyoshim-i.github.io/tsc/" class="card-link">
-                TSC-16 <span class="title-sub">// 16-Voice PCM/FM Synth</span>
+                TSC-16 <span class="title-sub">// Famicom &amp; MSX Sound Cartridge</span>
               </a>
             </h3>
-            <p class="card-tagline">Clean-Room 16-Voice PCM/FM Synthesizer Chip &amp; WebAssembly AudioWorklet Workstation</p>
+            <p class="card-tagline">16-Voice PCM/FM Sound Chip for Famicom and MSX Cartridges, Plugins &amp; the Browser</p>
           </header>
 
           <div class="card-content">
             <p>
-              16-voice hybrid PCM/FM synthesizer chip with 16 built-in ROM waveforms, 2-op FM, resonant SVF, LFO, 3x AHDSR EGs, and stereo reverb. The exact same <code>Aun</code> DSP kernel compiles to ARM Cortex-M33 (RP2350 / MSX), native VST3/CLAP, and browser WebAssembly AudioWorklet with Web MIDI support.
+              16-voice hybrid PCM/FM sound chip on working RP2350B cartridges for the Famicom and MSX. They play songs with an on-screen music player and run game ROMs with expansion audio, sent from the browser over WebUSB. The same <code>Aun</code> DSP kernel also runs in VST3/CLAP plugins and in a WebAssembly synth with Web MIDI.
             </p>
             <ul class="tech-tags" role="list" aria-label="TSC-16 tech stack">
               <li>Wasm / AudioWorklet</li>
               <li>Aun Fixed-Point DSP</li>
-              <li>Web MIDI / egui</li>
-              <li>VST3 / CLAP / RP2350</li>
+              <li>Famicom / MSX / RP2350</li>
+              <li>WebUSB / Web MIDI</li>
+              <li>VST3 / CLAP</li>
             </ul>
           </div>
 
           <footer class="card-footer">
-            <a href="https://toyoshim-i.github.io/tsc/" class="btn-launch" aria-label="Launch Demo: TSC-16 WebAssembly Synthesizer">
-              <span aria-hidden="true">▶</span> LAUNCH DEMO
+            <a href="https://toyoshim-i.github.io/tsc/synth/" class="btn-launch" aria-label="Launch Demo: TSC-16 WebAssembly Synthesizer">
+              <span aria-hidden="true">▶</span> WASM SYNTH
+            </a>
+            <a href="https://toyoshim-i.github.io/tsc/" class="btn-sub-demo" aria-label="Open the TSC-16 Cartridge Tools">
+              <span aria-hidden="true">▶</span> CARTRIDGE TOOLS
             </a>
             <a href="https://github.com/toyoshim-i/tsc" class="btn-repo" aria-label="GitHub Repository: tsc">
               GitHub ↗
