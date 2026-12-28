@@ -60,7 +60,7 @@
     <nav class="control-bar" aria-label="Project filters and search">
       <div class="filter-group" role="group" aria-label="Category filter">
         <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
-          <span class="chip-prefix">[00]</span> ALL <span class="chip-count">21</span>
+          <span class="chip-prefix">[00]</span> ALL <span class="chip-count">22</span>
         </button>
         <button type="button" class="filter-chip" data-filter="demo" aria-pressed="false">
           <span class="chip-prefix">[01]</span> LIVE DEMOS <span class="chip-count">9</span>
@@ -72,7 +72,7 @@
           <span class="chip-prefix">[03]</span> DOCS &amp; SPEC <span class="chip-count">3</span>
         </button>
         <button type="button" class="filter-chip" data-filter="repo" aria-pressed="false">
-          <span class="chip-prefix">[04]</span> TOOLS &amp; REPOS <span class="chip-count">9</span>
+          <span class="chip-prefix">[04]</span> TOOLS &amp; REPOS <span class="chip-count">10</span>
         </button>
       </div>
 
@@ -720,6 +720,22 @@
           </header>
           <p class="repo-desc">
             High-fidelity <code>no_std</code> FM, SSG, and ADPCM sound chip emulation library in Rust (<code>YM2151</code> OPM, <code>YM2203</code> OPN, <code>YM2149</code> SSG, <code>MSM6258V</code> ADPCM) with board-level analog filters/mixer, rational clock &amp; resampling utilities, and an S98/VGM player example.
+          </p>
+        </article>
+
+        <!-- fuseman68k -->
+        <article class="card repo-card" data-category="repo" data-tags="fuseman68k x68000 human68k fuse filesystem hda hdf scsi sasi bluescsi fat16 fat12 sjis rust linux retro">
+          <header class="card-header">
+            <div class="pane-head">
+              <span class="node-id">REPO-10 // RETRO_FS</span>
+              <span class="lang-tag">Rust / FUSE</span>
+            </div>
+            <h3>
+              <a href="https://github.com/toyoshim-i/fuseman68k" class="card-link">fuseman68k</a>
+            </h3>
+          </header>
+          <p class="repo-desc">
+            Pure-Rust FUSE filesystem for mounting Sharp X68000 Human68k SCSI/SASI disk images (<code>.hda</code>/<code>.hdf</code>, 256/512/1024-byte sectors, <code>X68SCSI1</code>/<code>X68K</code> partitions, FAT12/FAT16, 18.3 filenames, Shift-JIS &harr; UTF-8) read/write on Linux.
           </p>
         </article>
       </div>
