@@ -60,7 +60,7 @@
     <nav class="control-bar" aria-label="Project filters and search">
       <div class="filter-group" role="group" aria-label="Category filter">
         <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
-          <span class="chip-prefix">[00]</span> ALL <span class="chip-count">22</span>
+          <span class="chip-prefix">[00]</span> ALL <span class="chip-count">23</span>
         </button>
         <button type="button" class="filter-chip" data-filter="demo" aria-pressed="false">
           <span class="chip-prefix">[01]</span> LIVE DEMOS <span class="chip-count">9</span>
@@ -69,7 +69,7 @@
           <span class="chip-prefix">[02]</span> WebGPU / AI <span class="chip-count">5</span>
         </button>
         <button type="button" class="filter-chip" data-filter="docs" aria-pressed="false">
-          <span class="chip-prefix">[03]</span> DOCS &amp; SPEC <span class="chip-count">3</span>
+          <span class="chip-prefix">[03]</span> DOCS &amp; SPEC <span class="chip-count">4</span>
         </button>
         <button type="button" class="filter-chip" data-filter="repo" aria-pressed="false">
           <span class="chip-prefix">[04]</span> TOOLS &amp; REPOS <span class="chip-count">10</span>
@@ -562,6 +562,43 @@
               📖 OPEN MANUAL
             </a>
             <a href="https://github.com/toyoshim-i/aydb" class="btn-repo" aria-label="GitHub Repository: aydb">
+              GitHub ↗
+            </a>
+          </footer>
+        </article>
+
+        <!-- kinection -->
+        <article class="card doc-card" data-category="docs" data-tags="kinection pcb placement routing autorouter kicad eda pathfinder mcp rust mdbook">
+          <header class="card-header">
+            <div class="pane-head">
+              <span class="node-id">DOC-04 // EDA_TOOLCHAIN</span>
+              <span class="doc-badge">ONLINE MANUAL</span>
+            </div>
+            <h3>
+              <a href="https://toyoshim-i.github.io/kinection/" class="card-link">
+                kinection <span class="title-sub">// PCB Layout Engine</span>
+              </a>
+            </h3>
+            <p class="card-tagline">Headless, Agent-Native PCB Placement and Routing Engine</p>
+          </header>
+
+          <div class="card-content">
+            <p>
+              Offline physical PCB layout toolchain in Rust paired with <code>kinema</code>. Drives direct IR sync, decoupling-aware auto and manual placement, steerable multi-layer PathFinder routing, copper pours, pure-Rust SVG/PNG rendering, deterministic <code>.kicad_pcb</code> export, and headless <code>kicad-cli</code> DRC over CLI and MCP.
+            </p>
+            <ul class="tech-tags" role="list" aria-label="kinection tech stack">
+              <li>Rust</li>
+              <li>PathFinder Router</li>
+              <li>MCP Server</li>
+              <li>KiCad Export</li>
+            </ul>
+          </div>
+
+          <footer class="card-footer">
+            <a href="https://toyoshim-i.github.io/kinection/" class="btn-doc" aria-label="Read Documentation: kinection Online Manual">
+              📖 OPEN MANUAL
+            </a>
+            <a href="https://github.com/toyoshim-i/kinection" class="btn-repo" aria-label="GitHub Repository: kinection">
               GitHub ↗
             </a>
           </footer>
